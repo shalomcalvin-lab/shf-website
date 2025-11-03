@@ -1,0 +1,40 @@
+body {
+    background-color: lightcyan;
+    color: black;
+    padding: 0;
+    margin: 0;
+}
+
+.banner {
+    background: url(IMG_2745.JPG) no-repeat center;
+    padding: 100px;
+    margin: auto;
+    color: black;
+    background-size: cover;
+
+}
+
+header {
+    color: brown;
+    align-items: center;
+    justify-items: center;
+
+}
+
+nav {
+    padding: 0;
+    margin: 0;
+    border-radius: 20%;
+
+}
+
+nav a {
+    text-decoration: none;
+    color: lightcoral;
+    padding: 0 7px;
+    font-weight: bold;
+}
+.form{
+    align-items: center;
+
+}
